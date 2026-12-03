@@ -7,6 +7,12 @@ editor: visual
 
 \
 
+-   **Graduate Service and Leadership Award**\
+    Graduate department award
+
+-   **Outstanding Assistant in Instruction Award**\
+    Graduate department award for excellence in teaching
+
 -   **Freiwald Scholarship**\
     Scholarship for undergraduates to carry out research in areas with substantial mathematical content
 

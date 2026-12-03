@@ -14,12 +14,12 @@ editor: visual
 ###### SDS 2200: Elementary Probability and Statistics
 
 -   Assistant to Instructor
--   Fall 2024, Spring 2025
+-   Fall 2024, Spring 2025, Fall 2025
 
 ###### SDS 3200: Elementary to Intermediate Statistics and Data Analysis
 
 -   Assistant to Instructor
--   Fall 2023, Spring 2024
+-   Fall 2023, Spring 2024, Spring 2026
 
 ###### Calculus II Peer-Led Team Learning Program
 

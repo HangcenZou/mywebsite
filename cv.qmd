@@ -6,6 +6,6 @@ editor: visual
 # Curriculum Vitae
 \
 
-*last updated: July 2025
+*last updated: July 2026
 
-[![](cv202507.pdf){width="800" height="930"}](cv2025.pdf)
+[![](cv_visa.pdf){width="800" height="930"}](cv2026.pdf)

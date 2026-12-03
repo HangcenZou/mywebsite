@@ -7,6 +7,24 @@ editor: visual
 
 \
 
+## 2026
+
+::: {layout-ncol="3" layout-valign="bottom"}
+[![Santa Fe, United States](pics/DSCF3736.JPG){fig-align="left" width="220"}](pics/DSCF3736.JPG)
+
+[![Albuquerque, United States](pics/DSCF3913.JPG){fig-align="left" width="220"}](pics/DSCF3913.JPG)
+
+[![Ojo Spa Resort, United States](pics/DSCF3880.JPG){fig-align="left" width="220"}](pics/DSCF3880.JPG)
+:::
+
+::: {layout-ncol="2" layout-valign="bottom"}
+[![Santa Fe, United States](pics/DSCF3485.JPG){fig-align="left" width="350"}](pics/DSCF3485.JPG)
+
+[![New York City, United States](pics/DSCF3178.JPG){fig-align="left" width="350"}](pics/DSCF3178.JPG)
+:::
+
+\
+
 ## 2025
 
 ::: {layout-ncol="3" layout-valign="bottom"}
@@ -108,7 +126,7 @@ editor: visual
 ::: {layout-ncol="2" layout-valign="bottom"}
 [![Qomolangma, China](pics/IMG_4666.JPG){fig-align="left" width="350"}](pics/IMG_4666.JPG)
 
-[![Duoqing Lake, China](pics/IMG_4631.JPG){fig-align="left" width="350"}](pics/IMG_4631.JPG)
+[![Kangrinboqe, China](pics/IMG_4687.JPG){fig-align="left" width="350"}](pics/IMG_4687.JPG)
 :::
 
 ::: {layout-ncol="2" layout-valign="bottom"}
@@ -116,12 +134,6 @@ editor: visual
 [![Tibet, China](pics/IMG_4668.JPG){fig-align="left" width="350"}](pics/IMG_4668.JPG)
 
 [![Lake Nam, China](pics/IMG_4740.JPG){fig-align="left" width="350"}](pics/IMG_4740.JPG)
-:::
-
-::: {layout-ncol="2" layout-valign="bottom"}
-[![Kangrinboqe, China](pics/IMG_4693.JPG){fig-align="left" width="350"}](pics/IMG_4693.JPG)
-
-[![Kangrinboqe, China](pics/IMG_4687.JPG){fig-align="left" width="350"}](pics/IMG_4687.JPG)
 :::
 
 ::: {layout-ncol="2" layout-valign="bottom"}
